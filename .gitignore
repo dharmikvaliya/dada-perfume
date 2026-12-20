@@ -13,4 +13,6 @@ server/uploads/
 !server/uploads/.gitkeep
 server/data/
 .vercel/
+package-lock.json
+
 
