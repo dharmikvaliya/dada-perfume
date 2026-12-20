@@ -1,0 +1,88 @@
+@theme {
+  --color-canvas: #0b0b0b;
+  --color-panel: #12100f;
+  --color-band: #24160f;
+  --color-ink: #f8f5ef;
+  --color-accent: #c6a66b;
+  --color-highlight: #e3cca0;
+  --color-on-accent: #0b0b0b;
+  --color-subtle: #b9afa5;
+}
+
+:root { color-scheme: dark; }
+:root[data-theme="ivory"] {
+  color-scheme: light;
+  --color-canvas: #faf6ed;
+  --color-panel: #fffdf8;
+  --color-band: #eee1cc;
+  --color-ink: #2f2018;
+  --color-accent: #815823;
+  --color-highlight: #684117;
+  --color-on-accent: #fffdf8;
+  --color-subtle: #6b5947;
+  --color-red-400: #aa352f;
+  --color-red-200: #671814;
+  --color-emerald-200: #103e30;
+}
+
+.theme-selector {
+  display: inline-flex;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 42%, transparent);
+  border-radius: 100px;
+  padding: 2px;
+  gap: 1px;
+}
+.theme-selector button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: var(--color-ink);
+}
+.theme-selector button:hover { background: color-mix(in srgb, var(--color-accent) 15%, transparent); }
+.theme-selector button[aria-pressed=true] {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+@media (max-width: 399px) {
+  .shop-header.container-luxury { padding-inline: 12px; }
+  .shop-header a[aria-label="DADA PERFUME Home"] span:first-child { font-size: 17px; }
+  .shop-header a[aria-label="DADA PERFUME Home"] span:last-child { font-size: 8px; }
+  .shop-header button[aria-label]:last-child { padding-inline: 6px; }
+}
+[data-theme="ivory"] header {
+  background: rgb(250 246 237 / 97%);
+  border-bottom: 1px solid #decfb9;
+}
+[data-theme="ivory"] .surat-hero { background: #faf6ed; }
+[data-theme="ivory"] .surat-hero picture:after {
+  background: linear-gradient(90deg,#faf6ed 4%,#faf6edf5 30%,#faf6edd4 44%,transparent 66%);
+}
+[data-theme="ivory"] .surat-hero em { color: #88571e; }
+[data-theme="ivory"] .surat-hero a:first-child,
+[data-theme="ivory"] .purchase-actions button {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+[data-theme="ivory"] .surat-hero a:first-child:hover,
+[data-theme="ivory"] .purchase-actions button:hover:not(:disabled) { background: #603913; }
+[data-theme="ivory"] .size-option,
+[data-theme="ivory"] .admin-edit button,
+[data-theme="ivory"] .admin-edit label { color: #684117; border-color: #ad8c5a; }
+[data-theme="ivory"] .size-option[aria-pressed=true] {
+  color: #402b12;
+  background: #f1dfc1;
+  border-color: #7d5119;
+}
+[data-theme="ivory"] .admin-edit input:not([type=checkbox]),
+[data-theme="ivory"] .admin-edit select { background: #fffdf8; color: #302219; }
+[data-theme="ivory"] :focus-visible { outline-color: #85581e; }
+[data-theme="ivory"] .purchase-actions a:hover { background: #f5e9d6; }
+@media (max-width:760px) {
+  [data-theme="ivory"] .surat-hero { padding-top:64px; }
+  [data-theme="ivory"] .surat-hero picture { height:clamp(180px,34svh,330px); }
+  [data-theme="ivory"] .surat-hero picture:after {
+    background:linear-gradient(0deg,#faf6ed,transparent 22%);
+  }
+}

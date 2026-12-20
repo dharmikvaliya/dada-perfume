@@ -1,0 +1,111 @@
+{
+  "source": "User-supplied Instagram comment by @ashish_dhola_",
+  "currency": "INR",
+  "scope": "private demo reference only",
+  "whatsapp": "919737913964",
+  "products": [
+    {
+      "name": "AD Special",
+      "slug": "ad-special",
+      "description": "Cool and sweet, described as Ashish Dhola’s signature scent.",
+      "identityPending": false,
+      "variants": [
+        {
+          "sizeMl": 60,
+          "pricePaise": 69900,
+          "verificationStatus": "provisional"
+        },
+        {
+          "sizeMl": 100,
+          "pricePaise": 99900,
+          "verificationStatus": "provisional"
+        }
+      ]
+    },
+    {
+      "name": "Dubai Night",
+      "slug": "dubai-night",
+      "description": "For people on the move throughout the day.",
+      "identityPending": false,
+      "variants": [
+        {
+          "sizeMl": 60,
+          "pricePaise": 79900,
+          "verificationStatus": "provisional"
+        },
+        {
+          "sizeMl": 100,
+          "pricePaise": 119900,
+          "verificationStatus": "provisional"
+        }
+      ]
+    },
+    {
+      "name": "Arabic",
+      "slug": "arabic",
+      "description": "A cool scent for parties and functions.",
+      "identityPending": false,
+      "variants": [
+        {
+          "sizeMl": 60,
+          "pricePaise": 79900,
+          "verificationStatus": "provisional"
+        },
+        {
+          "sizeMl": 100,
+          "pricePaise": 119900,
+          "verificationStatus": "provisional"
+        }
+      ]
+    },
+    {
+      "name": "Cool Mind",
+      "slug": "cool-mind",
+      "description": "A cool scent suggested for office wear.",
+      "identityPending": false,
+      "variants": [
+        {
+          "sizeMl": 60,
+          "pricePaise": 79900,
+          "verificationStatus": "provisional"
+        },
+        {
+          "sizeMl": 100,
+          "pricePaise": 119900,
+          "verificationStatus": "provisional"
+        }
+      ]
+    },
+    {
+      "name": "Dada Musk Rizali",
+      "slug": "dada-musk-rizali",
+      "description": "A light fragrance suggested for warm, active days.",
+      "identityPending": false,
+      "variants": [
+        {
+          "sizeMl": 60,
+          "pricePaise": 99900,
+          "verificationStatus": "provisional"
+        },
+        {
+          "sizeMl": 100,
+          "pricePaise": 149900,
+          "verificationStatus": "provisional"
+        }
+      ]
+    },
+    {
+      "name": "Imezinaton",
+      "slug": null,
+      "description": "The seller describes a changing scent. Confirm the exact product name.",
+      "identityPending": true,
+      "variants": [
+        {
+          "sizeMl": 60,
+          "pricePaise": 99900,
+          "verificationStatus": "provisional"
+        }
+      ]
+    }
+  ]
+}

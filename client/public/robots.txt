@@ -1,0 +1,3 @@
+# Demo / Pre-launch: keep search indexing disabled until client approval
+User-agent: *
+Disallow: /

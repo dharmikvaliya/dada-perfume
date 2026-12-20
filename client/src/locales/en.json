@@ -1,0 +1,174 @@
+{
+  "nav": {
+    "home": "Home",
+    "collection": "Collection",
+    "quiz": "Personal consultation",
+    "story": "Our Story",
+    "visit": "Visit Us",
+    "contact": "Contact",
+    "search": "Search fragrances",
+    "wishlist": "Wishlist",
+    "bag": "Bag",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "kicker": "DADA PERFUME · SURAT",
+    "headline": "A Fragrance to Remember.",
+    "subheadline": "Choose your fragrance and bottle size. Confirm delivery with our Surat team on WhatsApp.",
+    "ctaPrimary": "Explore Collection",
+    "ctaSecondary": "Personal consultation"
+  },
+  "collection": {
+    "kicker": "SIGNATURE COLLECTION",
+    "heading": "Discover Your Signature.",
+    "viewAll": "View Full Collection",
+    "priceOnRequest": "Price on Request",
+    "askOnWhatsApp": "Ask on WhatsApp",
+    "addToBag": "Add to Bag",
+    "viewDetails": "View Details",
+    "quickView": "Quick View",
+    "conceptNote": "Concept imagery for preview. Bottle packaging, sizes & INR prices are confirmed on WhatsApp.",
+    "searchPlaceholder": "Search fragrances",
+    "noResults": "No fragrances match your search.",
+    "resetFilters": "Reset Search"
+  },
+  "quiz": {
+    "kicker": "PERSONAL CONSULTATION",
+    "heading": "Find a scent that feels like you.",
+    "step": "Step",
+    "of": "of",
+    "back": "Back",
+    "restart": "Restart Quiz",
+    "seeResult": "Reveal Recommendation",
+    "whatsappConsult": "Send Preferences on WhatsApp",
+    "q1": "When will you wear your perfume?",
+    "q2": "Which fragrance style do you prefer?",
+    "q3": "How strong do you prefer your fragrance?",
+    "q4": "Who are you shopping for?",
+    "q5": "What is your preferred budget?"
+  },
+  "categories": {
+    "kicker": "EXPLORE BY CHARACTER",
+    "heading": "Ask about a fragrance",
+    "subtitle": "Select a style to ask our team on WhatsApp."
+  },
+  "story": {
+    "kicker": "SURAT, GUJARAT",
+    "heading": "From Surat, with a personal touch.",
+    "greeting": "જય કષ્ટભંજન દેવ",
+    "body1": "Rooted in Mota Varachha and Katargam, Dada Perfume brings personal fragrance guidance to Surat — helping every guest choose a scent suited to their occasion, weather, and style.",
+    "body2": "Whether you visit our counter in person to sample testers or enquire from anywhere in Gujarat and India via WhatsApp courier, every bottle is confirmed directly with Ashish Dhola’s team."
+  },
+  "instagram": {
+    "kicker": "INSIDE DADA PERFUME",
+    "heading": "From Our Counter & Reels",
+    "follow": "Follow us on Instagram"
+  },
+  "stores": {
+    "kicker": "VISIT OUR BRANCHES",
+    "heading": "Visit Our Stores in Surat",
+    "copyAddress": "Copy Address",
+    "copied": "Copied",
+    "directions": "Search Maps",
+    "call": "Call Store",
+    "chat": "Chat on WhatsApp"
+  },
+  "faq": {
+    "kicker": "BEFORE YOU ORDER",
+    "heading": "Good to Know",
+    "q1": "Where is Dada Perfume located?",
+    "a1": "Visit us at Mota Varachha or Katargam in Surat.",
+    "q2": "How can I check perfume prices and bottle sizes?",
+    "a2": "Choose a size to see the price. Ask our team about other sizes.",
+    "q3": "Does Dada Perfume provide courier delivery?",
+    "a3": "Yes, courier ordering is available via WhatsApp. Include your 6-digit PIN code in your bag enquiry to confirm coverage and courier charges.",
+    "q4": "Does sending a WhatsApp message place an order?",
+    "a4": "No. You review the message in WhatsApp first, and stock, final total, and payment are confirmed directly with our team."
+  },
+  "bag": {
+    "title": "Your Selection",
+    "emptyTitle": "Your bag is empty",
+    "emptyBody": "Explore our signature collection and add fragrances to enquire on WhatsApp.",
+    "continue": "Continue Exploring",
+    "pinLabel": "Delivery PIN Code (Optional)",
+    "pinPlaceholder": "e.g. 395006",
+    "totalLabel": "Subtotal before delivery",
+    "requestTotal": "Request Total on WhatsApp",
+    "sendWhatsApp": "Enquire on WhatsApp",
+    "clear": "Clear Bag",
+    "disclaimer": "Confirm courier charges and availability in WhatsApp."
+  },
+  "wishlist": {
+    "title": "Saved Fragrances",
+    "empty": "No saved fragrances yet.",
+    "moveToBag": "Move to Bag",
+    "remove": "Remove"
+  },
+  "contact": {
+    "kicker": "GET IN TOUCH",
+    "heading": "Contact & Courier Enquiry",
+    "name": "Your Name",
+    "phone": "Phone / WhatsApp Number",
+    "type": "Enquiry Type",
+    "fragrance": "Preferred Fragrance (Optional)",
+    "pin": "Delivery PIN Code (Optional)",
+    "message": "Your Message",
+    "submit": "Submit Enquiry",
+    "submitting": "Sending..."
+  },
+  "shop": {
+    "title": "The scent",
+    "place": "of Surat.",
+    "from": "From",
+    "size": "Choose a size",
+    "concept": "Concept preview",
+    "unavailable": "Currently unavailable",
+    "limit": "Check the quantity already in your bag.",
+    "pin": "Enter a six-digit PIN or leave blank.",
+    "stale": "Remove unavailable items or select a size again.",
+    "retry": "Service unavailable. Try again",
+    "summary": "Your preferences",
+    "consult": "Send your choices to our Surat team for a personal recommendation."
+  },
+  "choices": {
+    "Everyday": "Everyday",
+    "Office": "Office",
+    "Wedding": "Wedding",
+    "Evening": "Evening",
+    "Special Occasion": "Special Occasion",
+    "Gift": "Gift",
+    "Fresh": "Fresh",
+    "Floral": "Floral",
+    "Woody": "Woody",
+    "Oud": "Oud",
+    "Spicy": "Spicy",
+    "Sweet": "Sweet",
+    "Unsure": "Unsure",
+    "Light": "Light",
+    "Balanced": "Balanced",
+    "Strong": "Strong",
+    "Myself": "Myself",
+    "Someone special": "Someone special",
+    "A gift": "A gift",
+    "Flexible": "Flexible",
+    "Under ₹500": "Under ₹500",
+    "Above ₹2,000": "Above ₹2,000"
+  },
+  "forms": {
+    "product": "Product enquiry",
+    "courier": "Courier delivery",
+    "gift": "Gifting",
+    "wholesale": "Wholesale",
+    "general": "General",
+    "nameError": "Enter your name",
+    "phoneError": "Enter a valid phone number",
+    "messageError": "Write at least five characters",
+    "pinCodeError": "Enter a six-digit PIN",
+    "saved": "Saved in the local demo. Contact the shop on WhatsApp for a reply."
+  },
+  "theme": {
+    "label": "Theme",
+    "midnight": "Midnight Gold",
+    "ivory": "Ivory Gold"
+  }
+}

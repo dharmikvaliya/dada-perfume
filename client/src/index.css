@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/themes.css";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  body {
+    overflow-x: hidden;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  /* Ensure Gujarati and Hindi diacritics never clip */
+  [lang="gu"], [lang="hi"], .indic-safe {
+    line-height: 1.75;
+    padding-top: 0.08em;
+    padding-bottom: 0.08em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.container-luxury {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.hairline-gold {
+  border-color: var(--color-border-dark);
+}
+
+.hairline-ivory {
+  border-color: var(--color-border-light);
+}
+
+button:not(:disabled), summary {cursor:pointer}
+button:disabled,a[aria-disabled=true]{opacity:.48;cursor:not-allowed}
+.size-option {font-size:.84rem;padding:.55rem .7rem;border:1px solid #675643;color:#ecdfc7}
+.size-option[aria-pressed=true]{border-color:#c6a66b;background:#392e1e;color:white}
+.purchase-actions{display:flex;flex-wrap:wrap;gap:.55rem}
+.purchase-actions>*{flex:1 1 115px;display:grid;place-content:center;text-align:center;padding:.72rem .45rem;font-size:.81rem;line-height:1.4;border:1px solid #786242}
+.purchase-actions button{background:#c6a66b;color:#101010;font-weight:600}
+.purchase-actions button:hover:not(:disabled){background:#e3cca0}
+.purchase-actions a:hover{border-color:#e3cca0}
+.purchase button[aria-label]{min-width:40px;height:40px;border:1px solid #685639}
+html:is([lang=gu],[lang=hi]) :is(button,a,h1,h2,h3,p,label,span){letter-spacing:normal;line-height:1.55}
+body:has([role=dialog]) {overflow:hidden}
+:focus-visible{outline:2px solid #c6a66b;outline-offset:3px}
+
+.surat-hero{position:relative;isolation:isolate;min-height:clamp(590px,87svh,900px);display:grid;align-items:center;padding-block:110px 64px;background:#0b0b0b}
+.surat-hero picture,.surat-hero picture:after,.surat-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:73% center;z-index:-1}
+.surat-hero picture:after{content:"";background:linear-gradient(90deg,#070605ed,transparent 75%)}
+.surat-hero h1{font-size:clamp(4rem,7.7vw,8rem);line-height:.96;letter-spacing:-.045em;margin:1.3rem 0 1.7rem;font-weight:400}
+.surat-hero em{display:block;color:#e9c68b}
+html:not([lang=en]) .surat-hero h1{line-height:1.23}
+html:not([lang=en]) .surat-hero em{font-style:normal}
+@media(max-width:760px){
+ .surat-hero{display:block;padding:0 0 2rem;min-height:0}
+ .surat-hero picture{display:block;position:relative;height:clamp(210px,43svh,385px)}
+ .surat-hero picture:after{background:linear-gradient(0deg,#0b0b0b,transparent 23%)}
+ .surat-hero img{object-position:85% center}
+ .surat-hero h1{font-size:clamp(3rem,13vw,4.2rem);margin:.8rem 0}
+ .surat-hero .container-luxury>div{margin-top:1rem}
+ .surat-hero .container-luxury a{font-size:.8rem;padding:.6rem .7rem}
+}
+
+.admin-edit {display:grid;gap:12px;align-content:start;min-width:0}
+.admin-edit label{display:block;font-size:.86rem;color:#e3cca0}
+.admin-edit input:not([type=checkbox]),.admin-edit select{display:block;width:100%;min-width:0;background:#101010;color:#fcfaf5;border:1px solid #614e37;padding:.6rem;margin:.3rem 0}
+.admin-edit button{border:1px solid #c6a66b;padding:.6rem;color:#e3cca0}

@@ -1,0 +1,27 @@
+:root {
+  /* Core Luxury Palette */
+  --color-obsidian: #0b0b0b;
+  --color-charcoal: #12100f;
+  --color-gold: #c6a66b;
+  --color-gold-light: #e3cca0;
+  --color-ivory: #f8f5ef;
+  --color-burgundy: #531c24;
+  --color-espresso: #24160f;
+  --color-saffron: #e58a26;
+  --color-muted: #766d62;
+  --color-border-dark: rgba(198, 166, 107, 0.18);
+  --color-border-light: rgba(18, 16, 15, 0.12);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', 'Noto Sans Gujarati', 'Noto Sans Devanagari', Georgia, serif;
+  --font-body: 'Manrope', 'Noto Sans Gujarati', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(2.65rem, 6vw, 5.5rem);
+  --text-h2: clamp(1.9rem, 3.8vw, 3.25rem);
+  --text-h3: clamp(1.25rem, 2vw, 1.75rem);
+  --text-body: clamp(0.95rem, 1.1vw, 1.05rem);
+
+  /* Layout */
+  --container-max: 1440px;
+}
