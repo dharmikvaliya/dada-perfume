@@ -12,7 +12,9 @@ import {
 } from '../seeds/demoData.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = process.env.DEMO_DATA_DIR || path.resolve(__dirname, '../../data');
+const DATA_DIR =
+  process.env.DEMO_DATA_DIR ||
+  (process.env.VERCEL ? path.join('/tmp', 'dada-perfume-data') : path.resolve(__dirname, '../../data'));
 const STORE_FILE = path.join(DATA_DIR, 'demo-store.json');
 
 export interface DemoEnquiry {
@@ -111,15 +113,17 @@ function loadState(): DemoState {
 }
 
 function commit(next: DemoState) {
+  state = next;
   try {
-    fs.mkdirSync(DATA_DIR, {recursive:true});
+    fs.mkdirSync(DATA_DIR, { recursive: true });
     const tmp = STORE_FILE + '.tmp';
-    fs.writeFileSync(tmp, JSON.stringify(next,null,2), 'utf-8');
+    fs.writeFileSync(tmp, JSON.stringify(next, null, 2), 'utf-8');
     fs.renameSync(tmp, STORE_FILE);
-    state = next;
-  } catch(error) {
-    state = null;
-    throw error;
+  } catch (error) {
+    const code = (error as NodeJS.ErrnoException)?.code;
+    if (code !== 'EROFS' && code !== 'EACCES') {
+      console.warn('[DemoStore] Non-fatal persistence warning:', code || error);
+    }
   }
 }
 
